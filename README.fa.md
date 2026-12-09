@@ -7,7 +7,7 @@
   <p>نمایش مشترک ترمینال برای پروژه‌های Papilio</p>
   <p>بر پایهٔ <a href="https://rich.readthedocs.io/">Rich</a></p>
   <p>
-    <a href="CHANGELOG.md"><img alt="پیش‌نمایش توسعه" src="https://img.shields.io/badge/version-0.1.0.dev0-2458B8"></a>
+    <a href="CHANGELOG.md"><img alt="نسخهٔ 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2458B8"></a>
     <a href="CONTRIBUTING.md"><img alt="پایتون ۳.۱۱ تا ۳.۱۴" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
     <a href="LICENSE"><img alt="مجوز MIT" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
   </p>
@@ -24,12 +24,12 @@ Papilio CLI بنر هر پروژه، کنسول‌های جدا برای نتی�
 راهنمای فرمان‌ها را عوض می‌کند و پیکربندی فرمان و لاگ در خود پروژه می‌ماند.
 [راهنمای ابزارها](docs/README.md)
 
-## اجرای محلی
+## اجرای پیش‌نمایش
 
-از ریشهٔ مخزن اجرا کنید.
+بسته را نصب کنید و پیش‌نمایش بنر شروع را ببینید.
 
 ```bash
-python -m pip install .
+python -m pip install papilio-cli
 papilio-cli papilio-tasks --subtitle "Starting the Taskiq worker" \
   --detail "Entry point=app.tasks:broker"
 ```

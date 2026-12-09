@@ -7,7 +7,7 @@
   <p>Shared terminal presentation for Papilio projects.</p>
   <p>Built on <a href="https://rich.readthedocs.io/">Rich</a>.</p>
   <p>
-    <a href="CHANGELOG.md"><img alt="Development preview" src="https://img.shields.io/badge/version-0.1.0.dev0-2458B8"></a>
+    <a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2458B8"></a>
     <a href="CONTRIBUTING.md"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
   </p>
@@ -24,12 +24,12 @@ Rich logging handlers, tables, JSON output, progress, and interactive prompts.
 Use the optional Click extra for branded help without replacing your existing
 command or log configuration. [See the toolkit guide](docs/README.md).
 
-## Try it locally
+## Try the banner
 
-From the repository root:
+Install the package and preview a startup banner.
 
 ```bash
-python -m pip install .
+python -m pip install papilio-cli
 papilio-cli papilio-tasks --subtitle "Starting the Taskiq worker" \
   --detail "Entry point=app.tasks:broker"
 ```

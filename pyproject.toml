@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "papilio-cli"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "Shared Rich terminal presentation for Papilio"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -12,13 +12,17 @@ license = "MIT"
 license-files = ["LICENSE"]
 dependencies = ["rich>=14.1,<16", "pyfiglet>=1.0.4,<2"]
 classifiers = [
-    "Development Status :: 2 - Pre-Alpha",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Typing :: Typed",
 ]
+
+[project.urls]
+Source = "https://github.com/amupouya/papilio-cli"
+Documentation = "https://github.com/amupouya/papilio-cli/tree/main/docs"
+Issues = "https://github.com/amupouya/papilio-cli/issues"
 
 [project.scripts]
 papilio-cli = "papilio_cli._main:main"
