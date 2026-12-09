@@ -1,0 +1,51 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" width="540" alt="Papilio CLI">
+  </picture>
+  <h1>Papilio CLI</h1>
+  <p>Shared terminal presentation for Papilio projects.</p>
+  <p>Built on <a href="https://rich.readthedocs.io/">Rich</a>.</p>
+  <p>
+    <a href="CHANGELOG.md"><img alt="Development preview" src="https://img.shields.io/badge/version-0.1.0.dev0-2458B8"></a>
+    <a href="CONTRIBUTING.md"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
+    <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
+  </p>
+  <p>
+    <a href="docs/README.md">Documentation</a> ·
+    <a href="CHANGELOG.md">Changelog</a> ·
+    <a href="CONTRIBUTING.md">Contributing</a> ·
+    <a href="README.fa.md">فارسی</a>
+  </p>
+</div>
+
+Papilio CLI provides project banners, paired output and diagnostic consoles,
+Rich logging handlers, tables, JSON output, progress, and interactive prompts.
+Use the optional Click extra for branded help without replacing your existing
+command or log configuration. [See the toolkit guide](docs/README.md).
+
+## Try it locally
+
+From the repository root:
+
+```bash
+python -m pip install .
+papilio-cli papilio-tasks --subtitle "Starting the Taskiq worker" \
+  --detail "Entry point=app.tasks:broker"
+```
+
+The preview writes to stderr in a terminal and leaves redirected output
+alone. `papilio-cli --version` prints only the version to stdout.
+
+```python
+from papilio_cli import show_banner
+
+show_banner("papilio-tasks", subtitle="Starting the Taskiq worker")
+```
+
+Papilio Tasks and Papilio API integration will follow separately.
+The preview does not install or invoke either project.
+
+## License
+
+[MIT](LICENSE)

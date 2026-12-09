@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1135" height="400" viewBox="0 0 1135 400" role="img" aria-labelledby="papilio-title">
+  <title id="papilio-title">Papilio CLI</title>
+  <defs>
+    <linearGradient id="wing" x2="1" y2="0.15" gradientUnits="objectBoundingBox">
+      <stop stop-color="#74A6FF"/>
+      <stop offset="1" stop-color="#52DCD0"/>
+    </linearGradient>
+  </defs>
+  <g fill="#F2F4F7">
+    <path d="M26 67 C18 66 24 82 30 103 C46 164 83 215 147 239
+C163 245 177 250 187 256 C149 247 113 249 93 276
+C73 300 72 331 91 366 C95 374 100 380 106 377
+C133 360 169 331 194 303 C204 292 211 281 211 263
+C211 226 207 187 191 163 C154 111 74 75 26 67 Z"/>
+    <path d="M391 135 C369 139 332 152 307 165 C280 180 260 195 253 219
+C247 234 251 247 247 259 C231 276 229 291 239 307
+C258 334 292 362 326 377 C334 382 340 381 344 373
+C359 347 363 308 350 280 C337 253 307 248 267 253
+C300 241 346 226 371 198 C388 180 396 158 396 140
+C396 136 394 134 391 135 Z"/>
+  </g>
+  <path fill="url(#wing)" d="M430 30 C404 37 352 54 310 79 C274 100 246 125 235 151
+C230 164 228 180 230 198 C252 177 291 162 334 139
+C382 115 425 79 437 41 C439 35 437 28 430 30 Z"/>
+  <g transform="translate(408 151)" fill-rule="evenodd">
+    <g fill="#F2F4F7">
+      <path transform="translate(0)" d="M0 130V64C0 38 18 20 42 20S84 38 84 64 66 108 42 108c-5 0-10-1-15-3v25q0 6-6 6H6q-6 0-6-6Zm42-83a17 17 0 1 0 0 34 17 17 0 1 0 0-34Z"/>
+      <path transform="translate(88)" d="M42 20c25 0 43 18 43 44v38q0 6-6 6H64q-6 0-6-6v-2c-5 5-11 8-20 8C16 108 0 89 0 65 0 39 18 20 42 20Zm0 27a17 17 0 1 0 0 34 17 17 0 1 0 0-34Z"/>
+      <path transform="translate(178)" d="M0 130V64C0 38 18 20 42 20S84 38 84 64 66 108 42 108c-5 0-10-1-15-3v25q0 6-6 6H6q-6 0-6-6Zm42-83a17 17 0 1 0 0 34 17 17 0 1 0 0-34Z"/>
+      <path transform="translate(270)" d="M15-9a15 15 0 1 0 0 30 15 15 0 1 0 0-30ZM6 26h18q6 0 6 6v70q0 6-6 6H6q-6 0-6-6V32q0-6 6-6Z"/>
+      <path transform="translate(311)" d="M6-9h18q6 0 6 6v105q0 6-6 6H6q-6 0-6-6V-3q0-6 6-6Z"/>
+      <path transform="translate(352)" d="M15-9a15 15 0 1 0 0 30 15 15 0 1 0 0-30ZM6 26h18q6 0 6 6v70q0 6-6 6H6q-6 0-6-6V32q0-6 6-6Z"/>
+      <path transform="translate(391)" d="M44 20a44 44 0 1 0 0 88 44 44 0 1 0 0-88Zm0 27a17 17 0 1 0 0 34 17 17 0 1 0 0-34Z"/>
+      <rect x="483" y="52" width="42" height="22" rx="6"/>
+    </g>
+    <g fill="url(#wing)">
+      <path transform="translate(537)" d="M44 20c12 0 24 5 31 12 3 3 3 7 0 10L64 54c-3 3-6 3-9 0-3-4-7-6-11-6-10 0-17 7-17 16s7 16 17 16c5 0 8-2 12-6 3-3 6-3 9 0l11 12c3 3 3 7 0 10-8 8-20 12-32 12C18 108 0 89 0 64s18-44 44-44Z"/>
+      <path transform="translate(625)" d="M6-9h18q6 0 6 6v105q0 6-6 6H6q-6 0-6-6V-3q0-6 6-6Z"/>
+      <path transform="translate(666)" d="M15-9a15 15 0 1 0 0 30 15 15 0 1 0 0-30ZM6 26h18q6 0 6 6v70q0 6-6 6H6q-6 0-6-6V32q0-6 6-6Z"/>
+    </g>
+  </g>
+</svg>
