@@ -4,17 +4,21 @@
     <img src="assets/logo-light.svg" width="540" alt="Papilio CLI">
   </picture>
   <h1>Papilio CLI</h1>
-  <p>Shared terminal presentation for Papilio projects.</p>
+  <p>Rich terminal output, logging, and CLI presentation for modular Python applications.</p>
   <p>Built on <a href="https://rich.readthedocs.io/">Rich</a>.</p>
   <p>
-    <a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2458B8"></a>
-    <a href="CONTRIBUTING.md"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
+    <a href="CHANGELOG.md"><img alt="Repository version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2458B8"></a>
+    <a href="https://pypi.org/project/papilio-cli/"><img alt="Published version on PyPI" src="https://img.shields.io/pypi/v/papilio-cli?color=2458B8"></a>
+    <a href="https://t.me/papilio_framework"><img alt="Papilio Telegram channel" src="https://img.shields.io/badge/Telegram-Papilio-26A5E4?logo=telegram&amp;logoColor=white"></a>
+    <a href="https://pypi.org/project/papilio-cli/"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
   </p>
   <p>
     <a href="docs/README.md">Documentation</a> ·
+    <a href="https://github.com/amupouya/papilio-cli/releases">Releases</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
     <a href="CONTRIBUTING.md">Contributing</a> ·
+    <a href="https://github.com/amupouya/papilio-cli/actions/workflows/ci.yml">CI</a> ·
     <a href="README.fa.md">فارسی</a>
   </p>
 </div>
