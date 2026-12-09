@@ -43,8 +43,9 @@ from papilio_cli import show_banner
 show_banner("papilio-tasks", subtitle="Starting the Taskiq worker")
 ```
 
-اتصال Papilio Tasks و Papilio API جداگانه اضافه می‌شود. پیش‌نمایش هیچ‌کدام
-از این دو پروژه را نصب یا اجرا نمی‌کند.
+[Papilio Tasks](https://github.com/amupouya/papilio-tasks) و
+[Papilio API](https://github.com/amupouya/papilio-api) از این ابزارها در CLI خودشان
+استفاده می‌کنند. پیش‌نمایش هیچ‌کدام از این دو پروژه را نصب یا اجرا نمی‌کند.
 
 ## مجوز
 

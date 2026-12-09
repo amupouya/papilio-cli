@@ -43,8 +43,9 @@ from papilio_cli import show_banner
 show_banner("papilio-tasks", subtitle="Starting the Taskiq worker")
 ```
 
-Papilio Tasks and Papilio API integration will follow separately.
-The preview does not install or invoke either project.
+[Papilio Tasks](https://github.com/amupouya/papilio-tasks) and
+[Papilio API](https://github.com/amupouya/papilio-api) use the toolkit in their
+own CLI entry points. The preview does not install or invoke either project.
 
 ## License
 
