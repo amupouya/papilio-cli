@@ -32,7 +32,8 @@ class Terminal:
     def message(self, message: str, /, *, tone: Tone = "info") -> None:
         """Write a literal, labelled diagnostic to stderr."""
         style = _STYLES[tone] if not self.err.no_color else ""
-        label = Text(tone.upper(), style=style)
+        title = tone.upper()
+        label = Text(title, style=style)
         label.append("  ")
         label.append(message)
         self.err.print(label)

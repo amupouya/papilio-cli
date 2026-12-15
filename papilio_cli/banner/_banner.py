@@ -18,7 +18,8 @@ def _wordmark(title: str, width: int, *, color: bool) -> Text | None:
 
     for font in ("standard", "small"):
         figlet = Figlet(font=font, width=width)
-        lines = figlet.renderText(name.upper()).rstrip().splitlines()
+        uppercase = name.upper()
+        lines = figlet.renderText(uppercase).rstrip().splitlines()
         if not lines or len(lines) > figlet.Font.height:
             continue
         mark = Text()
@@ -26,7 +27,8 @@ def _wordmark(title: str, width: int, *, color: bool) -> Text | None:
             if index:
                 mark.append("\n")
             style = _PALETTE[min(index, len(_PALETTE) - 1)] if color else ""
-            mark.append(line.rstrip(), style=style)
+            trimmed = line.rstrip()
+            mark.append(trimmed, style=style)
         return mark if mark.plain.strip() else None
     return None
 
@@ -66,17 +68,20 @@ def show_banner(
         fields = Table.grid(padding=(0, 3))
         field_style = "#91A7C3" if color else ""
         for label, value in details.items():
-            fields.add_row(Text(label, style=field_style), Text(value))
+            content = Text(label, style=field_style)
+            field_value = Text(value)
+            fields.add_row(content, field_value)
         body.extend((Text(), fields))
 
     tag = Text(f" {title} ", style=f"bold black on {_ACCENT}" if color else "")
+    group = Group(*body)
     panel = Panel.fit(
-        Group(*body),
+        group,
         title=tag,
         title_align="left",
         border_style="#56799A" if color else "",
         style="#E6EDF7 on #121E2E" if color else "",
-        box=box.ROUNDED if color and not console.options.ascii_only else box.ASCII,
+        box=box.ROUNDED if color and (not console.options.ascii_only) else box.ASCII,
         padding=(1, 3),
     )
     console.print(panel, width=width)

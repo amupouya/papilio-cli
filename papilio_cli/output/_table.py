@@ -16,7 +16,8 @@ def table(
         title=Text(title) if title is not None else None, header_style="bold cyan"
     )
     for heading in headings:
-        result.add_column(Text(heading))
+        label = Text(heading)
+        result.add_column(label)
     for row in rows:
         result.add_row(*(Text(cell) for cell in row))
     return result
