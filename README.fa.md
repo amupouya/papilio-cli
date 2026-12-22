@@ -7,7 +7,7 @@
   <p>خروجی ترمینال، لاگ و نمایش CLI با Rich برای برنامه‌های ماژولار پایتون</p>
   <p>بر پایهٔ <a href="https://rich.readthedocs.io/">Rich</a></p>
   <p>
-    <a href="CHANGELOG.md"><img alt="نسخهٔ مخزن 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2458B8"></a>
+    <a href="CHANGELOG.md"><img alt="نسخهٔ مخزن 0.2.0" src="https://img.shields.io/badge/version-0.2.0-2458B8"></a>
     <a href="https://pypi.org/project/papilio-cli/"><img alt="نسخهٔ منتشرشده در PyPI" src="https://img.shields.io/pypi/v/papilio-cli?color=2458B8"></a>
     <a href="https://t.me/papilio_framework"><img alt="کانال تلگرام Papilio" src="https://img.shields.io/badge/Telegram-Papilio-26A5E4?logo=telegram&amp;logoColor=white"></a>
     <a href="https://pypi.org/project/papilio-cli/"><img alt="پایتون 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
@@ -27,6 +27,9 @@ Papilio CLI بنر هر پروژه، کنسول‌های جدا برای نتی�
 جدول، JSON، نوار پیشرفت و سؤال‌های تعاملی دارد. افزونهٔ اختیاری Click ظاهر
 راهنمای فرمان‌ها را عوض می‌کند و پیکربندی فرمان و لاگ در خود پروژه می‌ماند.
 [راهنمای ابزارها](docs/README.md)
+
+برای [فرمان‌های غیرهمگام Typer](docs/README.md#async-commands) با تزریق سرویس و مدیریت خطا،
+افزونهٔ `papilio-cli[dishka]` را نصب کنید.
 
 ## اجرای پیش‌نمایش
 

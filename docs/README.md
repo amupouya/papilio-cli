@@ -106,3 +106,68 @@ def worker() -> None:
 The theme applies to the command using it. It does not change global help
 or intercept options, completion, groups, or exit handling. Apps using
 Typer, argparse, or a framework CLI can use the presentation tools directly.
+
+## Async commands
+
+Install `python -m pip install 'papilio-cli[dishka]'`. A project supplies an
+async context manager that yields a Dishka container per invocation.
+The same declarations can be registered on separate Typer groups.
+
+```python
+from collections.abc import AsyncGenerator
+from contextlib import asynccontextmanager
+
+import typer
+from dishka import AsyncContainer, FromDishka, Provider, Scope, make_async_container
+
+from papilio_cli.commands import Commands
+
+cli = Commands()
+
+
+class Catalog:
+    def name(self, item_id: int) -> str:
+        return {1: "Gold"}[item_id]
+
+
+@cli.command()
+async def show(item_id: int, catalog: FromDishka[Catalog]) -> None:
+    typer.echo(catalog.name(item_id))
+
+
+@cli.error_handler(KeyError)
+def missing(exc: KeyError) -> str:
+    return "item_not_found"
+
+
+@asynccontextmanager
+async def scope() -> AsyncGenerator[AsyncContainer, None]:
+    provider = Provider(scope=Scope.REQUEST)
+    provider.provide(Catalog)
+    async with make_async_container(provider) as app, app() as request:
+        yield request
+
+
+root = typer.Typer()
+items = typer.Typer()
+cli.register(items, scope)
+root.add_typer(items, name="items")
+
+if __name__ == "__main__":
+    root()
+```
+
+Save as `example.py`. Run `python example.py items show 1` to print `Gold`.
+With ID 2, the command prints `item_not_found` on stderr and exits with 1.
+Typer handles help and usage errors before entering the scope. A missing
+argument exits with 2. Injected services are hidden from help.
+
+Use `@cli.command("lookup")` for an explicit name. Otherwise underscores become
+hyphens. Register each group once. For project defaults pass an exception-to-
+formatter mapping as `error_handlers=` to `register`. A group handler overrides
+the same type. The closest matching exception class wins. Formatters are
+synchronous and run after cleanup. Unhandled exceptions propagate.
+
+The command entrypoint owns its asyncio loop. In async code, await the
+original function with explicit dependencies. Keep synchronous commands on
+the native Typer group.

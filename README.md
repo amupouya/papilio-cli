@@ -7,7 +7,7 @@
   <p>Rich terminal output, logging, and CLI presentation for modular Python applications.</p>
   <p>Built on <a href="https://rich.readthedocs.io/">Rich</a>.</p>
   <p>
-    <a href="CHANGELOG.md"><img alt="Repository version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-2458B8"></a>
+    <a href="CHANGELOG.md"><img alt="Repository version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-2458B8"></a>
     <a href="https://pypi.org/project/papilio-cli/"><img alt="Published version on PyPI" src="https://img.shields.io/pypi/v/papilio-cli?color=2458B8"></a>
     <a href="https://t.me/papilio_framework"><img alt="Papilio Telegram channel" src="https://img.shields.io/badge/Telegram-Papilio-26A5E4?logo=telegram&amp;logoColor=white"></a>
     <a href="https://pypi.org/project/papilio-cli/"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
@@ -27,6 +27,9 @@ Papilio CLI provides project banners, paired output and diagnostic consoles,
 Rich logging handlers, tables, JSON output, progress, and interactive prompts.
 Use the optional Click extra for branded help without replacing your existing
 command or log configuration. [See the toolkit guide](docs/README.md).
+
+Use `papilio-cli[dishka]` for [async Typer commands](docs/README.md#async-commands)
+with injected services and scoped error handling.
 
 ## Try the banner
 
