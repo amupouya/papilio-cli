@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "papilio-cli"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shared Rich terminal presentation for Papilio"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -29,6 +29,7 @@ papilio-cli = "papilio_cli._main:main"
 
 [project.optional-dependencies]
 click = ["rich-click>=1.9.7,<2"]
+dishka = ["dishka>=1.10.1,<2", "typer>=0.27,<1"]
 
 [dependency-groups]
 build = ["build>=1.2,<2", "twine>=6,<8"]
@@ -38,6 +39,8 @@ dev = [
     { include-group = "test" },
     "pyright>=1.1.390,<2",
     "rich-click>=1.9.7,<2",
+    "dishka>=1.10.1,<2",
+    "typer>=0.27,<1",
     "ruff>=0.15,<1",
 ]
 

@@ -91,8 +91,8 @@ jobs:
           python -m pip check
           python -I -m pytest --import-mode=importlib "$GITHUB_WORKSPACE/tests"
           wheel=(dist/*.whl)
-          python -m pip install "${wheel[0]}[click]"
-          python -I -m pytest --import-mode=importlib "$GITHUB_WORKSPACE/tests/test_click.py"
+          python -m pip install "${wheel[0]}[click,dishka]"
+          python -I -m pytest --import-mode=importlib "$GITHUB_WORKSPACE/tests/test_click.py" "$GITHUB_WORKSPACE/tests/test_commands.py"
 
   publish-package:
     name: Publish to PyPI
@@ -129,7 +129,7 @@ jobs:
         run: |
           version=${GITHUB_REF_NAME#v}
           for attempt in 1 2 3 4 5; do
-            if python -m pip install --no-cache-dir --index-url https://pypi.org/simple "papilio-cli[click]==$version" 'pytest>=9,<10'; then
+            if python -m pip install --no-cache-dir --index-url https://pypi.org/simple "papilio-cli[click,dishka]==$version" 'pytest>=9,<10'; then
               break
             fi
             test "$attempt" -lt 5 || exit 1
